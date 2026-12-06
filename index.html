@@ -1,42 +1,219 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VoZHEs09sQhNku2D6fo1gMu3q4V+DoAR8bqXxXJpbtk='; script-src-attr 'none'; style-src 'sha256-gd0s1fxxRBIHqnyblbFJltURj8rpcXaquyA9BljWrjg='; style-src-attr 'none'; img-src 'self' data:; base-uri 'none'; object-src 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <meta name="description" content="A little world, made for two.">
-  <meta name="theme-color" content="#f8f3ec">
-  <title>Our Secret Formula</title>
-  <style>
-    :root { color-scheme: light; --paper: #f8f3ec; --ink: #4d3940; --rose: #81445e; --muted: #735f66; }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100svh; padding: 32px 20px; display: grid; place-items: center; background: var(--paper); color: var(--ink); font-family: Georgia, 'Times New Roman', serif; }
-    main { width: min(100%, 690px); padding: clamp(36px, 8vw, 76px) clamp(22px, 6vw, 64px); text-align: center; border: 1px solid #dac7cc; border-radius: 160px 160px 24px 24px; background: #fffdf8; box-shadow: 0 18px 70px #81445e0a; }
-    .mark { color: var(--rose); font-size: 37px; line-height: 1; margin: 0 0 32px; }
-    .eyebrow { margin: 0 0 20px; color: var(--rose); font-family: system-ui, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
-    h1 { margin: 0; font-size: clamp(41px, 8.5vw, 70px); font-weight: 400; line-height: 1.08; letter-spacing: -.045em; text-wrap: balance; }
-    .tagline { margin: 25px 0 0; color: var(--muted); font-size: clamp(16px, 3.5vw, 19px); font-style: italic; line-height: 1.6; }
-    .drops { display: flex; justify-content: center; gap: 10px; margin: 32px 0; }
-    .drops span { width: 6px; height: 8px; border-radius: 55% 55% 55% 5%; background: #ae7c8b; transform: rotate(-45deg); }
-    .drops span:nth-child(even) { background: #d8b7bd; }
-    .invitation { margin: 0; font-size: 21px; line-height: 1.5; }
-    .status { max-width: 360px; margin: 15px auto 0; font-family: system-ui, sans-serif; color: var(--muted); font-size: 14px; line-height: 1.75; text-wrap: pretty; }
-    footer { margin-top: 35px; color: var(--rose); font-family: system-ui, sans-serif; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
-    @media (max-width: 360px) { body { padding: 18px 12px; } main { padding: 40px 18px; } h1 { font-size: 39px; } }
-  </style>
+  <meta name="theme-color" content="#13131f">
+  <title>The First Rose · Our Secret Formula</title>
+  <style>:root{color-scheme:dark;--ivory:#f2e4da;--muted:#b6a1ac;--rose:#c691a7}*{box-sizing:border-box}html{min-height:100%;background:#13131f}body{margin:0;min-height:100vh;min-height:100svh;color:var(--ivory);background:radial-gradient(ellipse at 50% 39%,#38233266,transparent 48%),radial-gradient(ellipse at 50% 95%,#36243245,transparent 58%),linear-gradient(145deg,#0d1726,#1c1727 57%,#181521);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}body:after{content:'';position:fixed;inset:0;box-shadow:inset 0 0 14vw #05070e99;pointer-events:none}.entry{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;min-height:100svh;max-width:1000px;margin:auto;padding:clamp(25px,4svh,48px) 22px calc(26px + env(safe-area-inset-bottom));text-align:center}.chapter{margin:0;color:#cdb7b9;font:10px/1.4 system-ui,sans-serif;font-weight:400;letter-spacing:.3em;text-transform:uppercase}.rose-stage{width:min(570px,96%);height:clamp(235px,43svh,420px);margin:2px 0 -2px;pointer-events:none}.rose-stage svg{display:block;width:100%;height:100%;overflow:visible}.promise{position:relative;max-width:880px;margin:0;font-size:clamp(23px,3.4vw,37px);line-height:1.48;font-weight:400;letter-spacing:-.025em;text-wrap:balance;animation:words-in 1s .15s both}.promise span{display:block}.promise em{font-weight:400;color:#e4bdc7}.enter{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;margin-top:30px;padding:15px 25px;border:1px solid #c59aab70;border-radius:40px;background:linear-gradient(135deg,#8d536650,#53324770);color:#f4e6de;font:12px/1.5 system-ui,sans-serif;letter-spacing:.035em;text-decoration:none;box-shadow:0 7px 30px #05091235;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background-color .2s,border-color .2s}.enter span{font-size:15px;color:#d9b6c0}.enter:hover{background-color:#8b4e6c4d;border-color:#d7b7c5}.enter:focus-visible,.replay:focus-visible{outline:2px solid #efc9cb;outline-offset:6px}.replay{display:inline-block;margin-top:6px;padding:8px 10px;min-height:32px;color:#c7a8b6;font:11px/1.5 system-ui,sans-serif;text-underline-offset:4px;touch-action:manipulation}.signature{margin:14px 0 0;color:#a796a3;font:8px/1.5 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}.stem{animation:stem-in 1.5s both}.petals{transform-box:view-box;transform-origin:300px 205px}.outer{transform:translateZ(8px) rotateX(9deg) rotateY(-7deg) rotateZ(-1deg);animation:outer-bloom 5.6s .3s both}.middle{transform:translateZ(22px) rotateX(2deg) rotateY(4deg);animation:middle-bloom 4.8s .45s both}.heart{transform:translateZ(37px) rotateX(-6deg) rotateY(-5deg);animation:heart-bloom 4.5s .2s both}.rose-halo{animation:halo-in 6s both}.memories{opacity:0;animation:memories-in 3s 6.4s both}.drift{transform-box:view-box;transform-origin:300px 205px;opacity:0;animation:petal-drift 4s 4.4s both}.d1{--dx:-154px;--dy:-83px;--turn:-85deg}.d2{--dx:151px;--dy:-105px;--turn:116deg;animation-delay:4.65s}.d3{--dx:-115px;--dy:27px;--turn:-120deg;animation-delay:4.9s}.d4{--dx:140px;--dy:48px;--turn:104deg;animation-delay:5.1s}.d5{--dx:-76px;--dy:-130px;--turn:0deg;animation-delay:4.7s}.d6{--dx:101px;--dy:-140px;--turn:0deg;animation-delay:5.3s}@keyframes outer-bloom{0%{transform:translateZ(-12px) rotateX(-46deg) rotateY(28deg) rotateZ(-9deg) scale(.72,.92);opacity:.65}100%{transform:translateZ(8px) rotateX(9deg) rotateY(-7deg) rotateZ(-1deg);opacity:1}}@keyframes middle-bloom{0%{transform:translateZ(4px) rotateX(38deg) rotateY(-26deg) rotateZ(8deg) scale(.78,.94)}100%{transform:translateZ(22px) rotateX(2deg) rotateY(4deg)}}@keyframes heart-bloom{0%{transform:translateZ(10px) rotateX(-28deg) rotateY(24deg) rotateZ(-6deg) scale(.82,.95)}100%{transform:translateZ(37px) rotateX(-6deg) rotateY(-5deg)}}@keyframes stem-in{from{opacity:0}to{opacity:1}}@keyframes words-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@keyframes halo-in{from{opacity:0}to{opacity:.7}}@keyframes memories-in{from{opacity:0}to{opacity:.13}}@keyframes petal-drift{0%{opacity:0;transform:translate(0,0) rotate(0) scale(.4)}15%{opacity:.45}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--turn)) scale(.8)}}@media(max-width:420px){.entry{padding-inline:22px}.chapter{font-size:9px;letter-spacing:.26em}.promise{font-size:25px;line-height:1.43}.rose-stage{height:clamp(235px,40svh,350px)}.enter{font-size:12px;padding-inline:24px;margin-top:26px}.signature{margin-top:12px}}@media(max-height:650px){.entry{padding-top:20px;padding-bottom:20px}.rose-stage{height:220px}.promise{font-size:22px}.enter{margin-top:20px}.signature{margin-top:10px}}@media(prefers-reduced-motion:reduce){html:not(.play-bloom) *,html:not(.play-bloom) *:before,html:not(.play-bloom) *:after{animation:none!important;transition:none!important}html:not(.play-bloom) .petals{transform:none}html:not(.play-bloom) .stem,html:not(.play-bloom) .promise{opacity:1}html:not(.play-bloom) .memories{opacity:.1}html:not(.play-bloom) .drift{display:none}}
+
+/* Three HTML petal planes provide perspective; independent SVG hinges open
+   each petal and carry its curved highlight with it. No canvas or client JS. */
+.rose-sculpture{position:relative;width:100%;height:100%;perspective:780px;perspective-origin:50% 45%;transform-style:preserve-3d}
+/* The stem and petal planes share a single turn around their attachment point. */
+.rose-turn{position:absolute;inset:0;transform-origin:50% 50%;transform-style:preserve-3d;animation:rose-turn 5.9s cubic-bezier(.23,.5,.3,1) both}
+@keyframes rose-turn{0%{transform:rotateY(-36deg) rotateZ(-6deg)}58%{transform:rotateY(9deg) rotateZ(2deg)}100%{transform:rotateY(0) rotateZ(0)}}
+.rose-layer{position:absolute;inset:0;transform-origin:50% 50%;transform-style:preserve-3d}
+.rose-layer:not(.rose-base):not(.stem-plane) svg{filter:drop-shadow(0 4px 3px #210f1c66)}
+.rose-petal{transform-box:view-box;transform-origin:300px 246px;animation:petal-unfurl var(--petal-duration,5s) cubic-bezier(.16,.55,.3,1) var(--petal-delay,.3s) both}
+.petal-rim{fill:none;stroke:#ffe0e6;stroke-opacity:.48;stroke-width:1.05;stroke-linecap:round}
+.petal-outer-1{--fold-x:22px;--fold-y:0px;--fold-angle:34deg;--fold-width:.4;--fold-height:.92;--petal-duration:5.6s}
+.petal-outer-2{--fold-x:9px;--fold-y:8px;--fold-angle:15deg;--fold-width:.7;--fold-height:.94;--petal-duration:5.1s}
+.petal-outer-3{--fold-x:-3px;--fold-y:9px;--fold-angle:-8deg;--fold-width:.68;--fold-height:.94;--petal-duration:5s;--petal-delay:.4s}
+.petal-outer-4{--fold-x:-24px;--fold-y:1px;--fold-angle:-32deg;--fold-width:.42;--fold-height:.92;--petal-duration:5.5s;--petal-delay:.4s}
+.petal-outer-5{--fold-x:18px;--fold-y:-8px;--fold-angle:27deg;--fold-width:.48;--fold-height:.8;--petal-duration:5.3s;--petal-delay:.5s}
+.petal-outer-6{--fold-x:-14px;--fold-y:-6px;--fold-angle:-25deg;--fold-width:.5;--fold-height:.81;--petal-duration:5.2s;--petal-delay:.6s}
+.petal-middle-1{--fold-x:10px;--fold-y:5px;--fold-angle:24deg;--fold-width:.6;--fold-height:.9;--petal-delay:.4s}
+.petal-middle-2{--fold-x:-3px;--fold-y:6px;--fold-angle:-14deg;--fold-width:.66;--fold-height:.92;--petal-duration:4.7s;--petal-delay:.35s}
+.petal-middle-3{--fold-x:-6px;--fold-y:0px;--fold-angle:-18deg;--fold-width:.68;--fold-height:.9;--petal-duration:4.5s;--petal-delay:.55s}
+.petal-middle-4{--fold-x:8px;--fold-y:-7px;--fold-angle:20deg;--fold-width:.6;--fold-height:.8;--petal-duration:4.8s;--petal-delay:.6s}
+.petal-middle-5{--fold-x:1px;--fold-y:-10px;--fold-angle:9deg;--fold-width:.58;--fold-height:.75;--petal-duration:4.9s;--petal-delay:.5s}
+.petal-heart-1{--fold-x:3px;--fold-y:5px;--fold-angle:12deg;--fold-width:.8;--fold-height:.95;--petal-duration:4.5s;--petal-delay:.2s}
+.petal-heart-2{--fold-x:-2px;--fold-y:2px;--fold-angle:-16deg;--fold-width:.8;--fold-height:.94;--petal-duration:4.4s;--petal-delay:.35s}
+.petal-heart-3{--fold-x:1px;--fold-y:-4px;--fold-angle:10deg;--fold-width:.75;--fold-height:.82;--petal-duration:4.8s;--petal-delay:.4s}
+.petal-heart-4{--fold-x:0px;--fold-y:0px;--fold-angle:-8deg;--fold-width:.9;--fold-height:.96;--petal-duration:4.3s;--petal-delay:.3s}
+@keyframes petal-unfurl{from{transform:translate(var(--fold-x),var(--fold-y)) rotate(var(--fold-angle)) scale(var(--fold-width),var(--fold-height))}to{transform:translate(0,0) rotate(0) scale(1)}}
+
+.motion-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 14px;margin-top:6px}.motion-controls .replay{margin-top:0}.field-switch{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.field-pause{padding:8px 7px;min-height:32px;color:#c7a8b6;font:11px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;touch-action:manipulation}.when-paused{display:none}#pause-rose-field:checked+.field-pause .when-playing{display:none}#pause-rose-field:checked+.field-pause .when-paused{display:inline}#pause-rose-field:focus-visible+.field-pause{outline:2px solid #efc9cb;outline-offset:3px;border-radius:4px}
+/* Each rose has its own proportions, facing and drift. Keep all motion on
+   the same flight so the native pause control freezes the complete field. */
+.rose-field{--field-tempo:.89;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;perspective:650px;perspective-origin:50% 40%;-webkit-mask-image:radial-gradient(ellipse 46% 23% at 50% 75%,transparent 0%,#0003 65%,#000 100%);mask-image:radial-gradient(ellipse 46% 23% at 50% 75%,transparent 0%,#0003 65%,#000 100%)}
+.field-defs{position:absolute;width:0;height:0;overflow:hidden}
+.field-flight{position:absolute;left:50%;top:40%;width:112px;height:187px;opacity:0;transform-style:preserve-3d;will-change:transform,opacity;animation:rose-field-flight calc(var(--duration) * var(--field-tempo)) linear calc(var(--delay) * var(--field-tempo)) infinite}
+.field-flight svg{width:100%;height:100%;overflow:visible}
+/* Deliberately irregular lanes, small distant roses and larger foreground
+   roses, including side-facing, mirrored and gently upside-down stems. */
+.f1{--x:-26vw;--y:-21vh;--size:.74;--tilt:-38deg;--turn:11deg;--pitch:12deg;--yaw:-18deg;--mirror:1;--duration:22s;--delay:-4s}
+.f2{--x:23vw;--y:-14vh;--size:1.22;--tilt:64deg;--turn:-9deg;--pitch:-8deg;--yaw:23deg;--mirror:-1;--duration:24s;--delay:-16s}
+.f3{--x:-11vw;--y:19vh;--size:.6;--tilt:-112deg;--turn:14deg;--pitch:-14deg;--yaw:16deg;--mirror:1;--duration:20s;--delay:-9s}
+.f4{--x:14vw;--y:29vh;--size:1.08;--tilt:138deg;--turn:-12deg;--pitch:9deg;--yaw:-24deg;--mirror:1;--duration:23s;--delay:-6s}
+.f5{--x:-35vw;--y:3vh;--size:1.43;--tilt:27deg;--turn:-8deg;--pitch:-11deg;--yaw:19deg;--mirror:-1;--duration:26s;--delay:-21s}
+.f6{--x:32vw;--y:12vh;--size:.83;--tilt:-73deg;--turn:16deg;--pitch:15deg;--yaw:-13deg;--mirror:1;--duration:25s;--delay:-12s}
+.f7{--x:-17vw;--y:-34vh;--size:1.12;--tilt:166deg;--turn:10deg;--pitch:7deg;--yaw:25deg;--mirror:-1;--duration:21s;--delay:-14s}
+.f8{--x:13vw;--y:-25vh;--size:.66;--tilt:91deg;--turn:-15deg;--pitch:-16deg;--yaw:-20deg;--mirror:1;--duration:27s;--delay:-3s}
+.f9{--x:-29vw;--y:32vh;--size:.92;--tilt:-154deg;--turn:9deg;--pitch:13deg;--yaw:11deg;--mirror:-1;--duration:24s;--delay:-10s}
+.f10{--x:27vw;--y:35vh;--size:1.32;--tilt:43deg;--turn:12deg;--pitch:-9deg;--yaw:-17deg;--mirror:1;--duration:28s;--delay:-19s}
+.f11{--x:-7vw;--y:-12vh;--size:.57;--tilt:-14deg;--turn:-11deg;--pitch:-12deg;--yaw:22deg;--mirror:-1;--duration:23s;--delay:-17s}
+.f12{--x:8vw;--y:8vh;--size:1;--tilt:119deg;--turn:-8deg;--pitch:11deg;--yaw:-15deg;--mirror:1;--duration:26s;--delay:-7s}
+/* Extra staggered depth layers fill the field without increasing its pace. */
+.f13{--x:-20vw;--y:-5vh;--size:.88;--tilt:112deg;--turn:-10deg;--pitch:8deg;--yaw:17deg;--mirror:-1;--duration:25.5s;--delay:-6.8s}
+.f14{--x:24vw;--y:-33vh;--size:.68;--tilt:-174deg;--turn:13deg;--pitch:-10deg;--yaw:-22deg;--mirror:1;--duration:22.8s;--delay:-12.3s}
+.f15{--x:-39vw;--y:-25vh;--size:1.16;--tilt:-96deg;--turn:9deg;--pitch:14deg;--yaw:12deg;--mirror:-1;--duration:27.2s;--delay:-17.6s}
+.f16{--x:37vw;--y:27vh;--size:.73;--tilt:153deg;--turn:-14deg;--pitch:-7deg;--yaw:24deg;--mirror:1;--duration:21.6s;--delay:-3.4s}
+.f17{--x:-8vw;--y:-37vh;--size:.95;--tilt:35deg;--turn:-11deg;--pitch:11deg;--yaw:-19deg;--mirror:1;--duration:24.6s;--delay:-20.2s}
+.f18{--x:34vw;--y:-7vh;--size:.62;--tilt:-137deg;--turn:15deg;--pitch:-13deg;--yaw:15deg;--mirror:-1;--duration:26.4s;--delay:-9.7s}
+.f19{--x:-24vw;--y:25vh;--size:1.04;--tilt:-56deg;--turn:8deg;--pitch:9deg;--yaw:-21deg;--mirror:1;--duration:23.4s;--delay:-15.1s}
+.f20{--x:9vw;--y:-5vh;--size:.79;--tilt:74deg;--turn:-12deg;--pitch:-12deg;--yaw:18deg;--mirror:-1;--duration:28s;--delay:-23.1s}
+@keyframes rose-field-flight{
+  0%{opacity:0;transform:translate3d(var(--x),var(--y),-1500px) translate(-50%,-50%) rotate(var(--tilt)) rotateX(var(--pitch)) rotateY(var(--yaw)) scale(var(--size)) scaleX(var(--mirror))}
+  12%{opacity:.16}
+  60%{opacity:.38}
+  83%{opacity:.3}
+  100%{opacity:0;transform:translate3d(var(--x),var(--y),500px) translate(-50%,-50%) rotate(calc(var(--tilt) + var(--turn))) rotateX(var(--pitch)) rotateY(var(--yaw)) scale(var(--size)) scaleX(var(--mirror))}
+}
+#pause-rose-field:checked~.rose-field .field-flight{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){
+  html:not(.play-bloom) .field-flight{opacity:.08;transform:translate3d(var(--x),var(--y),0) translate(-50%,-50%) rotate(var(--tilt)) rotateX(var(--pitch)) rotateY(var(--yaw)) scale(calc(var(--size) * .5)) scaleX(var(--mirror));will-change:auto}
+  html:not(.play-bloom) .field-switch,html:not(.play-bloom) .field-pause{display:none}
+}
+
+</style>
 </head>
 <body>
-  <main>
-    <div class="mark" aria-hidden="true">♡</div>
-    <p class="eyebrow">A little world, made for two</p>
-    <h1>Our Secret<br>Formula</h1>
-    <p class="tagline">Eight drops. Two hearts. One love story.</p>
-    <div class="drops" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-    <p class="invitation">Your invitation is being prepared.</p>
-    <p class="status">The private entrance will appear here when it’s ready.</p>
-    <footer>Something lovely is on its way</footer>
+  <main class="entry">
+    <p class="chapter">The First Rose</p>
+    <div class="rose-stage"><div class="rose-sculpture" role="img" aria-label="A pink rose turning as its layered petals unfold, with faint roses gathering around it."><div class="rose-layer rose-base"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-hidden="true" focusable="false">
+<title id="sculpture-rose-base-rose-title">A single rose gently unfolding, with faint roses gathering around it.</title>
+<defs>
+  <radialGradient id="sculpture-rose-base-rose-silk" cx=".32" cy=".16" r=".94"><stop stop-color="#f5d0d9"/><stop offset=".24" stop-color="#dfa7bb"/><stop offset=".55" stop-color="#b66c8b"/><stop offset=".85" stop-color="#793650"/><stop offset="1" stop-color="#482238"/></radialGradient>
+  <linearGradient id="sculpture-rose-base-rose-shadow" x1=".14" y1="0" x2=".75" y2="1"><stop stop-color="#d49ab0"/><stop offset=".35" stop-color="#9b526f"/><stop offset=".7" stop-color="#653049"/><stop offset="1" stop-color="#381b2d"/></linearGradient>
+  <radialGradient id="sculpture-rose-base-rose-light" cx=".28" cy=".12" r=".95"><stop stop-color="#ffe4e8"/><stop offset=".25" stop-color="#e9b7c8"/><stop offset=".57" stop-color="#c785a1"/><stop offset=".85" stop-color="#91516f"/><stop offset="1" stop-color="#5c2b44"/></radialGradient>
+  <linearGradient id="sculpture-rose-base-rose-front" x1=".15" y1="0" x2=".55" y2="1"><stop stop-color="#efbdcf"/><stop offset=".2" stop-color="#d18ba9"/><stop offset=".6" stop-color="#9d5376"/><stop offset="1" stop-color="#58253f"/></linearGradient>
+  <radialGradient id="sculpture-rose-base-rose-aura"><stop stop-color="#ce8bab" stop-opacity=".15"/><stop offset="1" stop-color="#ce8bab" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sculpture-rose-base-rose-bowl-shade"><stop stop-color="#170c18" stop-opacity=".7"/><stop offset="1" stop-color="#170c18" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sculpture-rose-base-rose-stem" x2="1"><stop stop-color="#3b514d"/><stop offset=".6" stop-color="#86927b"/><stop offset="1" stop-color="#485c53"/></linearGradient>
+  <g id="sculpture-rose-base-remembered-rose" fill="none" stroke="#bd899b" stroke-width="1.1" stroke-linecap="round"><path d="M0 26C-30 13-36-12-20-20C-25-40 1-46 12-28C36-41 44-12 29 2C34 22 11 37 0 26ZM0 26C-23 5-7-22 13-23C29-12 16 14 0 26ZM-20-20C-1-16 8-3 5 18M29 2C6-8-8 0-11 13M1-10C14-18 23-1 8 6C-8 10-13-3 1-10ZM0 28Q-6 57 1 93M-1 62Q-23 42-26 62Q-10 76-1 68M0 75Q24 51 28 68Q13 85 0 81"/></g>
+</defs>
+<g class="memories" aria-hidden="true"><use href="#sculpture-rose-base-remembered-rose" transform="translate(117 210) rotate(-24) scale(.9)"/><use href="#sculpture-rose-base-remembered-rose" transform="translate(470 169) rotate(22) scale(.65)"/><use href="#sculpture-rose-base-remembered-rose" transform="translate(433 333) rotate(30) scale(.45)"/><use href="#sculpture-rose-base-remembered-rose" transform="translate(171 360) rotate(-29) scale(.4)"/></g>
+<ellipse class="rose-halo" cx="300" cy="218" rx="145" ry="122" fill="url(#sculpture-rose-base-rose-aura)" opacity=".7"/>
+
+
+
+
+<g class="drifting-petals" aria-hidden="true" fill="#d5a0b1"><path class="drift d1" d="M297 203Q282 196 288 186Q305 187 297 203Z"/><path class="drift d2" d="M305 207Q318 190 323 199Q323 212 305 207Z"/><path class="drift d3" d="M291 210Q280 219 276 208Q283 199 291 210Z"/><path class="drift d4" d="M311 211Q329 210 326 221Q314 226 311 211Z"/></g>
+<g class="sparks" aria-hidden="true" fill="#e6c6bd"><circle class="drift d5" cx="294" cy="199" r="1.7"/><circle class="drift d6" cx="309" cy="206" r="1.2"/></g>
+</svg></div><div class="rose-turn"><div class="rose-layer stem-plane"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-hidden="true" focusable="false"><defs>
+  <radialGradient id="sculpture-stem-plane-rose-silk" cx=".32" cy=".16" r=".94"><stop stop-color="#f5d0d9"/><stop offset=".24" stop-color="#dfa7bb"/><stop offset=".55" stop-color="#b66c8b"/><stop offset=".85" stop-color="#793650"/><stop offset="1" stop-color="#482238"/></radialGradient>
+  <linearGradient id="sculpture-stem-plane-rose-shadow" x1=".14" y1="0" x2=".75" y2="1"><stop stop-color="#d49ab0"/><stop offset=".35" stop-color="#9b526f"/><stop offset=".7" stop-color="#653049"/><stop offset="1" stop-color="#381b2d"/></linearGradient>
+  <radialGradient id="sculpture-stem-plane-rose-light" cx=".28" cy=".12" r=".95"><stop stop-color="#ffe4e8"/><stop offset=".25" stop-color="#e9b7c8"/><stop offset=".57" stop-color="#c785a1"/><stop offset=".85" stop-color="#91516f"/><stop offset="1" stop-color="#5c2b44"/></radialGradient>
+  <linearGradient id="sculpture-stem-plane-rose-front" x1=".15" y1="0" x2=".55" y2="1"><stop stop-color="#efbdcf"/><stop offset=".2" stop-color="#d18ba9"/><stop offset=".6" stop-color="#9d5376"/><stop offset="1" stop-color="#58253f"/></linearGradient>
+  <radialGradient id="sculpture-stem-plane-rose-aura"><stop stop-color="#ce8bab" stop-opacity=".15"/><stop offset="1" stop-color="#ce8bab" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sculpture-stem-plane-rose-bowl-shade"><stop stop-color="#170c18" stop-opacity=".7"/><stop offset="1" stop-color="#170c18" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sculpture-stem-plane-rose-stem" x2="1"><stop stop-color="#3b514d"/><stop offset=".6" stop-color="#86927b"/><stop offset="1" stop-color="#485c53"/></linearGradient>
+  <g id="sculpture-stem-plane-remembered-rose" fill="none" stroke="#bd899b" stroke-width="1.1" stroke-linecap="round"><path d="M0 26C-30 13-36-12-20-20C-25-40 1-46 12-28C36-41 44-12 29 2C34 22 11 37 0 26ZM0 26C-23 5-7-22 13-23C29-12 16 14 0 26ZM-20-20C-1-16 8-3 5 18M29 2C6-8-8 0-11 13M1-10C14-18 23-1 8 6C-8 10-13-3 1-10ZM0 28Q-6 57 1 93M-1 62Q-23 42-26 62Q-10 76-1 68M0 75Q24 51 28 68Q13 85 0 81"/></g>
+</defs>
+<g class="stem">
+ <path d="M302 251C296 300 315 327 302 370C293 403 302 428 297 449" fill="none" stroke="url(#sculpture-stem-plane-rose-stem)" stroke-width="4" stroke-linecap="round"/>
+ <path d="M305 335C285 313 263 298 242 306L245 314 251 316 254 323 263 323 267 330C283 335 293 338 305 335Z" fill="#526b5c" stroke="#71846c" stroke-width=".6"/><path d="M251 311Q277 319 304 335" fill="none" stroke="#b3b49a" opacity=".4" stroke-width=".7"/>
+ <path d="M302 379C319 355 340 342 361 345L358 354 352 357 348 365 339 366 333 374C319 379 312 382 302 379Z" fill="#405b50" stroke="#738374" stroke-width=".6"/><path d="M353 351Q326 363 303 379" fill="none" stroke="#acb398" opacity=".35" stroke-width=".7"/>
+ <path d="M299 283L291 290 298 288M306 354L314 348 307 350" fill="#728170"/>
+ <path d="M300 258Q276 251 269 235Q286 249 300 246Q315 247 329 236Q323 253 300 258Z" fill="#546a57"/>
+</g>
+<ellipse cx="300" cy="252" rx="95" ry="19" fill="url(#sculpture-stem-plane-rose-bowl-shade)"/>
+</svg></div><div class="rose-layer outer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-hidden="true" focusable="false"><defs>
+  <radialGradient id="sculpture-outer-rose-silk" cx=".32" cy=".16" r=".94"><stop stop-color="#f5d0d9"/><stop offset=".24" stop-color="#dfa7bb"/><stop offset=".55" stop-color="#b66c8b"/><stop offset=".85" stop-color="#793650"/><stop offset="1" stop-color="#482238"/></radialGradient>
+  <linearGradient id="sculpture-outer-rose-shadow" x1=".14" y1="0" x2=".75" y2="1"><stop stop-color="#d49ab0"/><stop offset=".35" stop-color="#9b526f"/><stop offset=".7" stop-color="#653049"/><stop offset="1" stop-color="#381b2d"/></linearGradient>
+  <radialGradient id="sculpture-outer-rose-light" cx=".28" cy=".12" r=".95"><stop stop-color="#ffe4e8"/><stop offset=".25" stop-color="#e9b7c8"/><stop offset=".57" stop-color="#c785a1"/><stop offset=".85" stop-color="#91516f"/><stop offset="1" stop-color="#5c2b44"/></radialGradient>
+  <linearGradient id="sculpture-outer-rose-front" x1=".15" y1="0" x2=".55" y2="1"><stop stop-color="#efbdcf"/><stop offset=".2" stop-color="#d18ba9"/><stop offset=".6" stop-color="#9d5376"/><stop offset="1" stop-color="#58253f"/></linearGradient>
+  <radialGradient id="sculpture-outer-rose-aura"><stop stop-color="#ce8bab" stop-opacity=".15"/><stop offset="1" stop-color="#ce8bab" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sculpture-outer-rose-bowl-shade"><stop stop-color="#170c18" stop-opacity=".7"/><stop offset="1" stop-color="#170c18" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sculpture-outer-rose-stem" x2="1"><stop stop-color="#3b514d"/><stop offset=".6" stop-color="#86927b"/><stop offset="1" stop-color="#485c53"/></linearGradient>
+  <g id="sculpture-outer-remembered-rose" fill="none" stroke="#bd899b" stroke-width="1.1" stroke-linecap="round"><path d="M0 26C-30 13-36-12-20-20C-25-40 1-46 12-28C36-41 44-12 29 2C34 22 11 37 0 26ZM0 26C-23 5-7-22 13-23C29-12 16 14 0 26ZM-20-20C-1-16 8-3 5 18M29 2C6-8-8 0-11 13M1-10C14-18 23-1 8 6C-8 10-13-3 1-10ZM0 28Q-6 57 1 93M-1 62Q-23 42-26 62Q-10 76-1 68M0 75Q24 51 28 68Q13 85 0 81"/></g>
+</defs>
+<g class="petals outer-petals" stroke="#e4acbb" stroke-opacity=".23" stroke-width=".9">
+ <g class="rose-petal petal-outer-1"><path d="M300 246C266 258 213 229 191 198C175 176 185 150 209 153C226 155 239 173 260 186C278 201 289 221 300 246Z" fill="url(#sculpture-outer-rose-shadow)"/><path class="petal-rim" d="M191 198C175 176 185 150 209 153C226 155 239 173 260 186"/></g>
+ <g class="rose-petal petal-outer-2"><path d="M297 230C258 214 229 190 231 157C233 131 250 117 269 132C284 145 287 173 305 190Z" fill="url(#sculpture-outer-rose-silk)"/><path class="petal-rim" d="M231 157C233 131 250 117 269 132"/></g>
+ <g class="rose-petal petal-outer-3"><path d="M285 190C267 171 265 137 287 124C305 111 321 124 327 143C337 124 362 129 366 149C369 178 338 205 313 217Z" fill="url(#sculpture-outer-rose-shadow)"/><path class="petal-rim" d="M287 124C305 111 321 124 327 143C337 124 362 129 366 149"/></g>
+ <g class="rose-petal petal-outer-4"><path d="M310 232C322 193 342 163 368 151C390 141 414 154 409 177C403 207 351 240 310 250Z" fill="url(#sculpture-outer-rose-silk)"/><path class="petal-rim" d="M368 151C390 141 414 154 409 177"/></g>
+ <g class="rose-petal petal-outer-5"><path d="M289 237C246 220 218 202 205 183C195 207 212 235 234 247C254 259 277 257 300 252Z" fill="url(#sculpture-outer-rose-front)"/><path class="petal-rim" d="M205 183C195 207 212 235 234 247"/></g>
+ <g class="rose-petal petal-outer-6"><path d="M301 252C338 255 373 233 389 211C400 194 393 184 387 183C366 209 330 207 310 226Z" fill="url(#sculpture-outer-rose-front)"/><path class="petal-rim" d="M301 252C338 255 373 233 389 211"/></g>
+</g>
+</svg></div><div class="rose-layer middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-hidden="true" focusable="false"><defs>
+  <radialGradient id="sculpture-middle-rose-silk" cx=".32" cy=".16" r=".94"><stop stop-color="#f5d0d9"/><stop offset=".24" stop-color="#dfa7bb"/><stop offset=".55" stop-color="#b66c8b"/><stop offset=".85" stop-color="#793650"/><stop offset="1" stop-color="#482238"/></radialGradient>
+  <linearGradient id="sculpture-middle-rose-shadow" x1=".14" y1="0" x2=".75" y2="1"><stop stop-color="#d49ab0"/><stop offset=".35" stop-color="#9b526f"/><stop offset=".7" stop-color="#653049"/><stop offset="1" stop-color="#381b2d"/></linearGradient>
+  <radialGradient id="sculpture-middle-rose-light" cx=".28" cy=".12" r=".95"><stop stop-color="#ffe4e8"/><stop offset=".25" stop-color="#e9b7c8"/><stop offset=".57" stop-color="#c785a1"/><stop offset=".85" stop-color="#91516f"/><stop offset="1" stop-color="#5c2b44"/></radialGradient>
+  <linearGradient id="sculpture-middle-rose-front" x1=".15" y1="0" x2=".55" y2="1"><stop stop-color="#efbdcf"/><stop offset=".2" stop-color="#d18ba9"/><stop offset=".6" stop-color="#9d5376"/><stop offset="1" stop-color="#58253f"/></linearGradient>
+  <radialGradient id="sculpture-middle-rose-aura"><stop stop-color="#ce8bab" stop-opacity=".15"/><stop offset="1" stop-color="#ce8bab" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sculpture-middle-rose-bowl-shade"><stop stop-color="#170c18" stop-opacity=".7"/><stop offset="1" stop-color="#170c18" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sculpture-middle-rose-stem" x2="1"><stop stop-color="#3b514d"/><stop offset=".6" stop-color="#86927b"/><stop offset="1" stop-color="#485c53"/></linearGradient>
+  <g id="sculpture-middle-remembered-rose" fill="none" stroke="#bd899b" stroke-width="1.1" stroke-linecap="round"><path d="M0 26C-30 13-36-12-20-20C-25-40 1-46 12-28C36-41 44-12 29 2C34 22 11 37 0 26ZM0 26C-23 5-7-22 13-23C29-12 16 14 0 26ZM-20-20C-1-16 8-3 5 18M29 2C6-8-8 0-11 13M1-10C14-18 23-1 8 6C-8 10-13-3 1-10ZM0 28Q-6 57 1 93M-1 62Q-23 42-26 62Q-10 76-1 68M0 75Q24 51 28 68Q13 85 0 81"/></g>
+</defs>
+<g class="petals middle-petals" stroke="#edc1cb" stroke-opacity=".3" stroke-width=".8">
+ <g class="rose-petal petal-middle-1"><path d="M296 239C264 226 242 196 249 172C252 157 268 153 281 166C293 178 293 198 311 205Z" fill="url(#sculpture-middle-rose-light)"/><path class="petal-rim" d="M249 172C252 157 268 153 281 166"/></g>
+ <g class="rose-petal petal-middle-2"><path d="M285 180C280 154 298 135 315 144C332 152 329 173 322 187C347 165 365 172 364 190C362 213 332 227 311 233Z" fill="url(#sculpture-middle-rose-silk)"/><path class="petal-rim" d="M285 180C280 154 298 135 315 144C332 152 329 173 322 187"/></g>
+ <g class="rose-petal petal-middle-3"><path d="M310 241C289 218 287 195 303 184C315 174 329 178 339 190C348 203 332 230 310 241Z" fill="url(#sculpture-middle-rose-shadow)"/><path class="petal-rim" d="M303 184C315 174 329 178 339 190"/></g>
+ <g class="rose-petal petal-middle-4"><path d="M278 191C265 193 262 210 274 224C284 238 300 247 313 245C338 240 357 224 360 206C340 220 316 218 300 207C292 200 285 193 278 191Z" fill="url(#sculpture-middle-rose-light)"/><path class="petal-rim" d="M278 191C265 193 262 210 274 224"/></g>
+ <g class="rose-petal petal-middle-5"><path d="M260 202C271 224 295 232 312 229C331 225 341 211 339 201C329 218 308 220 294 212C280 204 270 199 260 202Z" fill="url(#sculpture-middle-rose-front)"/><path class="petal-rim" d="M260 202C271 224 295 232 312 229C331 225 341 211 339 201"/></g>
+</g>
+</svg></div><div class="rose-layer heart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-hidden="true" focusable="false"><defs>
+  <radialGradient id="sculpture-heart-rose-silk" cx=".32" cy=".16" r=".94"><stop stop-color="#f5d0d9"/><stop offset=".24" stop-color="#dfa7bb"/><stop offset=".55" stop-color="#b66c8b"/><stop offset=".85" stop-color="#793650"/><stop offset="1" stop-color="#482238"/></radialGradient>
+  <linearGradient id="sculpture-heart-rose-shadow" x1=".14" y1="0" x2=".75" y2="1"><stop stop-color="#d49ab0"/><stop offset=".35" stop-color="#9b526f"/><stop offset=".7" stop-color="#653049"/><stop offset="1" stop-color="#381b2d"/></linearGradient>
+  <radialGradient id="sculpture-heart-rose-light" cx=".28" cy=".12" r=".95"><stop stop-color="#ffe4e8"/><stop offset=".25" stop-color="#e9b7c8"/><stop offset=".57" stop-color="#c785a1"/><stop offset=".85" stop-color="#91516f"/><stop offset="1" stop-color="#5c2b44"/></radialGradient>
+  <linearGradient id="sculpture-heart-rose-front" x1=".15" y1="0" x2=".55" y2="1"><stop stop-color="#efbdcf"/><stop offset=".2" stop-color="#d18ba9"/><stop offset=".6" stop-color="#9d5376"/><stop offset="1" stop-color="#58253f"/></linearGradient>
+  <radialGradient id="sculpture-heart-rose-aura"><stop stop-color="#ce8bab" stop-opacity=".15"/><stop offset="1" stop-color="#ce8bab" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sculpture-heart-rose-bowl-shade"><stop stop-color="#170c18" stop-opacity=".7"/><stop offset="1" stop-color="#170c18" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sculpture-heart-rose-stem" x2="1"><stop stop-color="#3b514d"/><stop offset=".6" stop-color="#86927b"/><stop offset="1" stop-color="#485c53"/></linearGradient>
+  <g id="sculpture-heart-remembered-rose" fill="none" stroke="#bd899b" stroke-width="1.1" stroke-linecap="round"><path d="M0 26C-30 13-36-12-20-20C-25-40 1-46 12-28C36-41 44-12 29 2C34 22 11 37 0 26ZM0 26C-23 5-7-22 13-23C29-12 16 14 0 26ZM-20-20C-1-16 8-3 5 18M29 2C6-8-8 0-11 13M1-10C14-18 23-1 8 6C-8 10-13-3 1-10ZM0 28Q-6 57 1 93M-1 62Q-23 42-26 62Q-10 76-1 68M0 75Q24 51 28 68Q13 85 0 81"/></g>
+</defs>
+<g class="petals heart-petals" stroke="#f3cbd2" stroke-opacity=".4" stroke-width=".7">
+ <g class="rose-petal petal-heart-1"><path d="M293 218C279 207 280 181 295 169C308 160 328 170 326 186C325 205 311 218 293 218Z" fill="url(#sculpture-heart-rose-shadow)"/><path class="petal-rim" d="M295 169C308 160 328 170 326 186"/></g>
+ <g class="rose-petal petal-heart-2"><path d="M289 193C293 174 315 170 320 183C324 194 315 204 305 205C311 195 308 187 300 189C294 189 291 195 289 199Z" fill="url(#sculpture-heart-rose-light)"/><path class="petal-rim" d="M289 193C293 174 315 170 320 183C324 194 315 204 305 205"/></g>
+ <g class="rose-petal petal-heart-3"><path d="M284 199C286 213 298 221 309 216C326 210 333 198 329 188C338 209 322 228 305 230C291 230 279 220 279 208Z" fill="url(#sculpture-heart-rose-silk)"/><path class="petal-rim" d="M284 199C286 213 298 221 309 216C326 210 333 198 329 188"/></g>
+ <g class="rose-petal petal-heart-4"><path d="M298 190C306 184 312 193 308 199C304 205 296 207 291 203C300 204 306 197 302 194Z" fill="#f0bfcc"/><path class="petal-rim" d="M298 190C306 184 312 193 308 199"/></g>
+</g>
+</svg></div></div></div></div>
+    <h1 class="promise"><span>These roses hold our first memory,</span><span>and I promise to make <em>a thousand more</em> with you.</span></h1>
+    <a class="enter" href="https://oursecretformula-private.khalid-akili96.workers.dev/login?enter=1">Enter Our Little World<span aria-hidden="true"> →</span></a>
+    <div class="motion-controls">
+      <a class="replay" href="/?bloom=1">Watch the rose bloom</a>
+      <input class="field-switch" type="checkbox" id="pause-rose-field" aria-label="Pause rose field">
+      <label class="field-pause" for="pause-rose-field"><span class="when-playing">Pause rose field</span><span class="when-paused">Let the roses drift</span></label>
+      <div class="rose-field" aria-hidden="true">
+  <svg class="field-defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0" focusable="false"><defs>
+    <g id="field-rose-shape" fill="none" stroke="#f6f2ee" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 25C-25 16-39-5-29-22C-27-29-20-31-15-29C-21-47 3-50 14-34C33-46 49-24 35-8C44 13 17 35 0 25Z"/>
+      <path d="M-29-22C-9-24 7-8 8 14M14-34C-4-37-15-16-8-2M35-8C17-18-5-6-10 12M0 25C-20 9-11-19 10-22C30-22 27 7 8 18M-17 0C-13 18 6 24 20 14M-8-5C-4-22 17-20 17-8C17 2 4 8-4 2C-12-4-5-13 3-12C11-11 10-3 3-1"/>
+      <path d="M0 28Q-9 64-2 89Q4 114-1 136M-3 83Q-24 60-36 72Q-25 90-3 89M-1 108Q18 83 33 92Q22 113-1 115M-32 73L-3 87M28 94L0 112"/>
+    </g>
+  </defs></svg>
+  <span class="field-flight f1"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f2"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f3"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f4"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f5"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f6"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f7"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f8"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f9"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f10"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f11"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f12"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f13"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f14"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f15"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f16"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f17"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f18"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f19"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+  <span class="field-flight f20"><svg viewBox="-60 -60 120 200" focusable="false"><use href="#field-rose-shape"/></svg></span>
+</div>
+
+    </div>
+    <p class="signature" aria-hidden="true">Our Secret Formula</p>
   </main>
+  <script>(()=>{function L(s){let p=Math.round(225600),f=s.createBuffer(2,p,24e3),e=f.getChannelData(0),u=f.getChannelData(1),r=[[60,.08,4.8,.095,-.2],[64,.62,4.6,.073,.22],[67,1.3,4.6,.069,-.12],[72,2.2,4.8,.07,.17],[76,3.45,4.5,.044,-.25],[79,4.7,3.9,.032,.26],[84,5.9,3.3,.021,.06]];for(let[t,h,i,d,x]of r){let b=440*2**((t-69)/12),w=Math.round(h*24e3),O=Math.sqrt((1-x)/2),C=Math.sqrt((1+x)/2);for(let y=0;y<i*24e3&&w+y<p;y++){let m=y/24e3,T=Math.min(1,m/.035),k=Math.min(1,(i-m)/.55),E=(Math.sin(2*Math.PI*b*m)*Math.exp(-.92*m)+.26*Math.sin(2*Math.PI*b*2.003*m)*Math.exp(-1.6*m)+.09*Math.sin(2*Math.PI*b*3.008*m)*Math.exp(-2.2*m)+.035*Math.sin(2*Math.PI*b*5.01*m)*Math.exp(-3*m))*d*T*Math.max(0,k);e[w+y]+=E*O,u[w+y]+=E*C}}let a=9173,o=0,c=0;for(let t=0;t<p;t++){a=Math.imul(a,1664525)+1013904223>>>0;let h=a/4294967296*2-1,i=t/24e3;o+=.12*(h-o),c+=.018*(h-c);let d=Math.sin(Math.PI*Math.min(1,i/7.2))**2,x=(o-c)*.014*d;e[t]+=x,u[t]+=x*.82}let g=e.slice(),B=u.slice();for(let[t,h]of[[.047,.23],[.113,.18],[.231,.13],[.419,.09],[.683,.055],[1.031,.03]]){let i=Math.round(t*24e3);for(let d=i;d<p;d++)e[d]+=B[d-i]*h,u[d]+=g[d-i]*h}let M=0;for(let t=0;t<p;t++)M=Math.max(M,Math.abs(e[t]),Math.abs(u[t]));let n=.42/Math.max(M,.42);for(let t=0;t<p;t++){let h=t/24e3,i=Math.min(1,h/.04,Math.max(0,(9.4-h)/1.15));e[t]*=n*i,u[t]*=n*i}return f}function S(s,l,p=()=>{}){let f=null;function e(){if(!f)return;let r=f;f=null;let a=s.currentTime;r.gain.gain.cancelScheduledValues(a),r.gain.gain.setValueAtTime(r.gain.gain.value,a),r.gain.gain.linearRampToValueAtTime(0,a+.07);try{r.source.stop(a+.08)}catch{}}function u(r=0){if(e(),r>=l.duration)return!1;let a=s.createBufferSource(),o=s.createGain();a.buffer=l,a.loop=!1,a.connect(o),o.connect(s.destination);let c=s.currentTime;o.gain.setValueAtTime(0,c),o.gain.linearRampToValueAtTime(.5,c+.1);let g={source:a,gain:o};return f=g,a.onended=()=>{a.disconnect(),o.disconnect(),f===g&&(f=null,p())},a.start(c,Math.max(0,r)),!0}return{play:u,stop:e}}function A(s,l){let p=s.AudioContext||s.webkitAudioContext;if(!p)return;let f=s.performance.now(),e=null,u=null,r=!0,a=!1,o=!1,c=0;function g(){c++,a=!1,u?.stop(),e?.state==="running"&&e.suspend().catch(()=>{})}function B(n){n&&l.documentElement.classList.add("play-bloom");let t=l.querySelector(".rose-stage");t&&t.replaceWith(t.cloneNode(!0))}async function M({gesture:n=!1,replay:t=!1,forceMotion:h=!1}={}){if(a||l.hidden||o)return;a=!0;let i=++c;try{if(e??=new p,e.state!=="running"){if(!n){r=!0;return}await e.resume()}if(i!==c||l.hidden||o){(l.hidden||o)&&e?.state==="running"&&e.suspend().catch(()=>{});return}if(e.state!=="running"){r=!0;return}u??=S(e,L(e),()=>{e?.state==="running"&&e.suspend().catch(()=>{})}),t&&B(h);let d=t?0:Math.max(0,(s.performance.now()-f)/1e3);u.play(d)&&(r=!1)}catch{i===c&&(r=!0)}finally{i===c&&(a=!1)}}l.addEventListener("click",n=>{let t=n.target?.closest?.("a,button,input,label");if(t?.matches?.(".replay")){if(n.button||n.metaKey||n.ctrlKey||n.shiftKey||n.altKey)return;n.preventDefault(),M({gesture:!0,replay:!0,forceMotion:!0})}else t?.matches?.("a")?(o=!0,g()):r&&M({gesture:!0,replay:!0})}),l.addEventListener("keydown",n=>{!r||n.repeat||n.metaKey||n.ctrlKey||n.altKey||n.target?.closest?.("a,button,input,label,textarea,select,[contenteditable]")||(n.key==="Enter"||n.key===" ")&&M({gesture:!0,replay:!0})}),l.addEventListener("visibilitychange",()=>{l.hidden&&g()}),s.addEventListener("pagehide",()=>{o=!0,g();let n=e;e=null,u=null,n?.close().catch(()=>{})}),s.addEventListener("pageshow",()=>{o=!1}),M()}typeof window<"u"&&typeof document<"u"&&A(window,document);})();
+</script>
 </body>
 </html>
